@@ -3,7 +3,10 @@ import { useEffect, useState } from "react";
 
 function Navbar() {
     const [isMenuOpen, setIsMenuOpen] = useState(false);        // Mobile menu
-    const [currentTheme, setCurrentTheme] = useState('dark');
+    const [currentTheme, setCurrentTheme] = useState(
+        JSON.parse(localStorage.getItem("currentTheme")) || 
+        'dark'
+    );
 
     function toggleTheme(){
         setCurrentTheme(prev=>(prev==='light' ? 'dark' : 'light'));
@@ -11,6 +14,7 @@ function Navbar() {
     }
     useEffect (()=>{
         document.documentElement.setAttribute('data-theme', currentTheme)
+        localStorage.setItem("currentTheme", JSON.stringify(currentTheme))
     }, [currentTheme])
 
     return (
