@@ -1,12 +1,12 @@
 
 import {
     Mail,
-    Github,
-    Linkedin,
     MapPin,
     Send,
-    ArrowUpRight
+    ArrowUpRight,
+    Table
 } from "lucide-react";
+import { FaGithub, FaLinkedin } from "react-icons/fa6";
 
 function Contact() {
     return (
@@ -54,7 +54,7 @@ function Contact() {
                         <div className="space-y-5">
 
                             <a
-                                href="mailto:YOUR_EMAIL"
+                                href="mailto:retam.mondal.work@gmail.com"
                                 className="flex items-center gap-4 group"
                             >
                                 <div className="w-12 h-12 rounded-xl bg-primary/10 text-primary flex items-center justify-center">
@@ -66,7 +66,7 @@ function Contact() {
                                         Email
                                     </p>
                                     <p className="text-text-primary font-medium group-hover:text-primary transition-colors">
-                                        YOUR_EMAIL
+                                        retam.mondal.work@gmail.com
                                     </p>
                                 </div>
 
@@ -107,18 +107,18 @@ function Contact() {
                                     aria-label="GitHub"
                                     className="w-12 h-12 rounded-xl border border-border flex items-center justify-center text-text-secondary hover:text-primary hover:border-primary transition-all"
                                 >
-                                    <Github size={21} />
+                                    <FaGithub size={21} />
                                 </a>
 
-                                {/* Add your LinkedIn URL here */}
+                                {/* LinkedIn URL */}
                                 <a
-                                    href="YOUR_LINKEDIN_URL"
+                                    href="www.linkedin.com/in/retam-mondal-work"
                                     target="_blank"
                                     rel="noreferrer"
                                     aria-label="LinkedIn"
                                     className="w-12 h-12 rounded-xl border border-border flex items-center justify-center text-text-secondary hover:text-primary hover:border-primary transition-all"
                                 >
-                                    <Linkedin size={21} />
+                                    <FaLinkedin size={21} />
                                 </a>
                             </div>
                         </div>

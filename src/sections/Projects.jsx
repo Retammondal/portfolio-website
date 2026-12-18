@@ -1,5 +1,6 @@
 
-import { ArrowUpRight, ExternalLink, Table, TableCellsMerge, TableCellsSplitIcon } from "lucide-react";
+import { ArrowUpRight, Code, Code2, ExternalLink, Table, TableCellsMerge, TableCellsSplitIcon } from "lucide-react";
+import { FaGit } from "react-icons/fa6";
 
 function Projects() {
     return (
@@ -74,7 +75,7 @@ function Projects() {
 
                             <div className="flex items-center gap-5 pt-3 border-t border-border">
                                 <a href="#" className="inline-flex items-center gap-2 text-sm font-semibold hover:text-primary transition-colors">
-                                    <TableCellsMerge size={18} />
+                                    <Code2 size={18} />
                                     Source Code
                                 </a>
 
@@ -131,7 +132,7 @@ function Projects() {
 
                             <div className="flex items-center gap-5 pt-3 border-t border-border">
                                 <a href="#" className="inline-flex items-center gap-2 text-sm font-semibold hover:text-primary transition-colors">
-                                    <Table size={18} />
+                                    <Code2 size={18} />
                                     Source Code
                                 </a>
 
@@ -188,7 +189,7 @@ function Projects() {
 
                             <div className="flex items-center gap-5 pt-3 border-t border-border">
                                 <a href="#" className="inline-flex items-center gap-2 text-sm font-semibold hover:text-primary transition-colors">
-                                    <TableCellsSplitIcon size={18} />
+                                    <Code2 size={18} />
                                     Source Code
                                 </a>
 

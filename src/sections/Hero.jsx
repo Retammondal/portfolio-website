@@ -1,6 +1,7 @@
 
 import { ArrowUpRight, Download, Code2, TableProperties, Table2Icon } from "lucide-react";
 import profileImage from "../assets/images/profileImage.webp";
+import { FaGithub, FaLinkedin } from "react-icons/fa";
 
 function Hero() {
     return (
@@ -57,6 +58,16 @@ function Hero() {
                         >
                             Contact Me
                         </a>
+
+                        <a
+                            href="./public/resume/Retam.Mondal.CV.pdf"
+                            download="Retam_Mondal_Resume.pdf"
+                            className="inline-flex items-center gap-2 px-6 py-3 rounded-xl border border-border text-text-primary font-semibold hover:border-primary hover:text-primary transition-all"
+                        >
+                            <Download size={18} />
+                            Download Resume
+                        </a>
+
                     </div>
 
                     {/* SOCIAL LINKS */}
@@ -66,11 +77,11 @@ function Hero() {
                         </span>
 
                         <a href="https://github.com/Retammondal" target="_blank" rel="noreferrer" aria-label="GitHub" className="text-text-secondary hover:text-primary transition-colors">
-                            <TableProperties size={22} />               {/* GItHub Icon */}
+                            <FaGithub size={22} />               {/* GItHub Icon */}
                         </a>
 
-                        <a href="#" aria-label="LinkedIn" className="text-text-secondary hover:text-primary transition-colors">
-                            <Table2Icon size={22} />                      {/* Linkedin Icon */}
+                        <a href="https://www.linkedin.com/in/retam-mondal-work/" aria-label="LinkedIn" className="text-text-secondary hover:text-primary transition-colors">
+                            <FaLinkedin size={22} />                      {/* Linkedin Icon */}
                         </a>
                     </div>
                 </div>
@@ -101,7 +112,7 @@ function Hero() {
                         </div>
                     </div>
 
-                    
+
                     <div className="absolute -bottom-5 -left-2 md:left-0 bg-surface border border-border rounded-xl px-5 py-3 shadow-xl">
                         <p className="text-sm font-semibold">Frontend Developer</p>
                         <p className="text-xs text-text-secondary">Building for the web</p>
